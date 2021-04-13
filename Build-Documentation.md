@@ -1,0 +1,64 @@
+# Build Documentation
+Build Documentation for Group 4's SYS265 Final Project.
+***
+
+### Directory
+* [Configuring Windows Core Through the Command Line](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#configuring-windows-core-through-the-command-line)
+* [Joining a Domain Through Powershell (On Windows Machines)](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#joining-a-domain-through-powershell-on-windows-machines)
+* [Joining CentOS Machines to a Domain](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#joining-centos-machines-to-a-domain)
+* [Networking an Ubuntu Server](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#networking-an-ubuntu-server)
+
+***
+
+## Configuring Windows Core Through the Command Line
+1. Log on and enter a new password when prompted
+2. `sconfig` and change the settings to the following:
+> * IP: 10.0.5.5
+> * Netmask: 255.255.255.0
+> * Gateway: 10.0.5.2
+> * Preferred DNS: 10.0.5.2
+> * Computer name: ad01-jason
+> * Manual Windows Update
+3. Restart when prompted for computer name
+4. Now, invoke powershell (`powershell`)
+5. Install AD: `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+6. Install the Forest with the command `Install-ADDSForest -DomainName domain-name.local` and enter password when prompted
+7. After installation is complete, if you use the command `whoami`, it should return "domain-name/administrator"
+
+***
+
+## Joining a Domain Through Powershell (On Windows Machines)
+1. Open up a command prompt with administrator privileges
+2. Invoke powershell with `powershell`
+3. `add-computer -domainname "jason" -restart` and type in the username and password of a Domain Administrator
+4. Your workstation will restart after implementing the domain change and you should now be a part of the domain.
+
+***
+
+## Joining CentOS Machines to a Domain
+1. `sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd` Installing Pre-req packages.
+2. `realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local` It will ask you for the password of the domain admin account.
+3. `realm list` To see if it joined correctly.
+4. You can now logout and login to the system as a domain user. (user@domain.local)
+
+***
+
+## Networking an Ubuntu Server
+1. Figure out the name of the interface that you want to configure. Use the command "ip link" to see the interfaces (mine was ens160)
+2. Navigate to your /etc/netplan directory, and you'll see a file called "00-installer-config.yaml". **Sudo** vi into this file
+3. Change the file to look like this:
+>      network:
+>        ethernets:
+>          ens160: //This is the name of whatever the interface you have
+>            dhcp: no
+>            addresses:
+>                    - 172.16.1.12/24
+>            gateway4: 172.16.1.2
+>            nameservers:
+>                    search: [domain-name.local]
+>                    addresses: [172.16.1.2]
+>        version: 2
+>        renderer: networkd
+4. Save the file
+5. Then `sudo netplan apply`. If you have any errors, the program will tell you where they are.
+6. Check that your changes are active by typing `ip addr` and see if your ens160 has changed IP addresses. You should now be able to ping inside and outside the network.
