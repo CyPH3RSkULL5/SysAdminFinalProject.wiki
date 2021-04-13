@@ -30,4 +30,4 @@ FW are setup with the following configurations
 10. Do not revert to HTTP
 
 **Continue Setup on MGMT1**
-Navigate to 172.16.1.2 and login to PfSense. Continue setting up the firewall here, and when complete you will be able to ping outside of the network.
+* Navigate to 172.16.1.2 and login to PfSense. Continue setting up the firewall here, and when complete you will be able to ping outside of the network.
