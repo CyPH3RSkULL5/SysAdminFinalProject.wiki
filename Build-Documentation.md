@@ -3,14 +3,14 @@ Build Documentation for Group 4's SYS265 Final Project.
 ***
 
 ## Directory
-* [Configuring Windows Core Through the Command Line](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#configuring-windows-core-through-the-command-line)
-* [Joining a Domain Through Powershell (On Windows Machines)](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#joining-a-domain-through-powershell-on-windows-machines)
-* [Joining CentOS Machines to a Domain](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#joining-centos-machines-to-a-domain)
+* [Configuring Windows Core Through the Command Line](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#configuring-windows-core-through-the-command-line)
+* [Joining a Domain Through Powershell (On Windows Machines)](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#joining-a-domain-through-powershell-on-windows-machines)
+* [Joining CentOS Machines to a Domain](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#joining-centos-machines-to-a-domain)
 
 **Ubuntu:**
-* [Networking an Ubuntu Server](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#networking-an-ubuntu-server)
-* [Changing Hostname on Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation/_edit#changing-hostname-on-ubuntu)
-* [Adding a Sudo User to Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation/_edit#adding-a-sudo-user-to-ubuntu)
+* [Networking an Ubuntu Server](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#networking-an-ubuntu-server)
+* [Changing Hostname on Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation/#changing-hostname-on-ubuntu)
+* [Adding a Sudo User to Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation/#adding-a-sudo-user-to-ubuntu)
 
 ***
 
