@@ -1,4 +1,3 @@
-# DC1 & DC2
 DC1 is setup with the following configurations
 ## Networking
 * Hostname: dc1-final
