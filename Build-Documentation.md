@@ -9,8 +9,8 @@ Build Documentation for Group 4's SYS265 Final Project.
 
 **Ubuntu:**
 * [Networking an Ubuntu Server](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#networking-an-ubuntu-server)
-* [Changing Hostname on Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation/#changing-hostname-on-ubuntu)
-* [Adding a Sudo User to Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation/#adding-a-sudo-user-to-ubuntu)
+* [Changing Hostname on Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#changing-hostname-on-ubuntu)
+* [Adding a Sudo User to Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#adding-a-sudo-user-to-ubuntu)
 
 ***
 
