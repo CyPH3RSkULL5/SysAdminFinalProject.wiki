@@ -3,7 +3,7 @@ Build Documentation for Group 4's SYS265 Final Project.
 ***
 
 ## Directory
-* [Configuring Windows Core Through the Command Line](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#configuring-windows-core-through-the-command-line)
+* [Configuring Windows Core Through the Command Line & Domain Setup](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#configuring-windows-core-through-the-command-line)
 * [Joining a Domain Through Powershell (On Windows Machines)](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#joining-a-domain-through-powershell-on-windows-machines)
 * [Joining CentOS Machines to a Domain](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#joining-centos-machines-to-a-domain)
 
@@ -23,7 +23,7 @@ Build Documentation for Group 4's SYS265 Final Project.
 > * Preferred DNS: 10.0.5.2
 > * Computer name: ad01-jason
 > * Manual Windows Update
-3. Restart when prompted for computer name
+3. Restart when prompted for computer name. You are now ready to create your domain.
 4. Now, invoke powershell (`powershell`)
 5. Install AD: `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 6. Install the Forest with the command `Install-ADDSForest -DomainName domain-name.local` and enter password when prompted
