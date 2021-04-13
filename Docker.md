@@ -1,6 +1,6 @@
 Docker is setup with the following configurations
 ## Networking
-* Hostname: docker-group04
+* DNS Hostname: docker-group4
 * Domain: group4.local
 * IP Address: 172.16.1.5
 * Default Gateway: 172.16.1.2
