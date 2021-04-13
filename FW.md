@@ -3,6 +3,7 @@ FW are setup with the following configurations
 * DNS Hostname: fw-group4
 * Domain: group4.local
 * IP Address: 172.16.1.2
+* WAN Address: 10.0.17.3
 
 ## Setup
 **WAN Address Configuration**
