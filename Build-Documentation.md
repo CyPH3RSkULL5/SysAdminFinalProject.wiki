@@ -2,11 +2,15 @@
 Build Documentation for Group 4's SYS265 Final Project.
 ***
 
-### Directory
+## Directory
 * [Configuring Windows Core Through the Command Line](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#configuring-windows-core-through-the-command-line)
 * [Joining a Domain Through Powershell (On Windows Machines)](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#joining-a-domain-through-powershell-on-windows-machines)
 * [Joining CentOS Machines to a Domain](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#joining-centos-machines-to-a-domain)
+
+**Ubuntu:**
 * [Networking an Ubuntu Server](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/_new#networking-an-ubuntu-server)
+* [Changing Hostname on Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation/_edit#changing-hostname-on-ubuntu)
+* [Adding a Sudo User to Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation/_edit#adding-a-sudo-user-to-ubuntu)
 
 ***
 
@@ -42,8 +46,8 @@ Build Documentation for Group 4's SYS265 Final Project.
 4. You can now logout and login to the system as a domain user. (user@domain.local)
 
 ***
-
-## Networking an Ubuntu Server
+## Ubuntu
+### Networking an Ubuntu Server
 1. Figure out the name of the interface that you want to configure. Use the command "ip link" to see the interfaces (mine was ens160)
 2. Navigate to your /etc/netplan directory, and you'll see a file called "00-installer-config.yaml". **Sudo** vi into this file
 3. Change the file to look like this:
@@ -62,3 +66,17 @@ Build Documentation for Group 4's SYS265 Final Project.
 4. Save the file
 5. Then `sudo netplan apply`. If you have any errors, the program will tell you where they are.
 6. Check that your changes are active by typing `ip addr` and see if your ens160 has changed IP addresses. You should now be able to ping inside and outside the network.
+
+### Changing Hostname on Ubuntu
+1. To view the current hostname, type `hostnamectl`
+2. To change, type `hostnamectl set-hostname newhostname`
+3. Verify that the name changed by again using the `hostnamectl` command
+4. You will also want to **sudo** vi into "/etc/hosts" and change the second host (presumably "ubuntu") to your new host name and save.
+5. Also, **sudo** vi into "/etc/cloud/cloud.cfg" and search for "preserve_hostname" and set that to true.
+> The cloud also automatically disables root SSH, which is a nice feature for us.
+6. **Make sure to add PTR and AAA records to the AD.**
+
+### Adding a Sudo User to Ubuntu
+1. In root, use the command `sudo adduser user`
+2. Fill in the necessary information
+3. To make the user a sudo user, use the command `usermod -aG sudo user`
