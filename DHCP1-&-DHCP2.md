@@ -1,6 +1,6 @@
 DHCP1 & DHCP2 are setup with the following configurations
 ## Networking
-* Hostname: dhcp1-group04, dhcp2-group04
+* DNS Hostname: dhcp1-group4, dhcp2-group4
 * Domain: group4.local
 * IP Address: 172.16.1.10, 11
 * Default Gateway: 172.16.1.2
