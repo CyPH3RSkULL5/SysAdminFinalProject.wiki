@@ -1,4 +1,4 @@
-DC1 is setup with the following configurations
+DC1 and DC2 are setup with the following configurations
 ## Networking
 * Hostname: dc1-final
 * Domain: group4.local
