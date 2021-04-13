@@ -28,3 +28,6 @@ FW are setup with the following configurations
 8. Press Enter to bypass IPv6
 9. Do not enable LAN DHCP Server
 10. Do not revert to HTTP
+
+**Continue Setup on MGMT1
+Navigate to 172.16.1.2 and login to PfSense. Continue setting up the firewall here, and when complete you will be able to ping outside of the network.
