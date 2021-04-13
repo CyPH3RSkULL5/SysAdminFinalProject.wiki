@@ -1,6 +1,6 @@
 DC1 and DC2 are setup with the following configurations
 ## Networking
-* Hostname: dc1-final, dc2-final
+* DNS Hostname: dc1-group4, dc2-group4
 * Domain: group4.local
 * IP Address: 172.16.1.12,13
 * Default Gateway: 172.16.1.2
