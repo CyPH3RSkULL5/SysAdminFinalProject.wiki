@@ -15,3 +15,4 @@ Go to the [Build Documentation](https://github.com/CyPH3RSkULL5/SysAdminFinalPro
 * Give DC2 the DNS role
 * On DC2 DNS, Add Secondary Zone from DC1 "group4.local"
 > We used [this link](https://www.readandexecute.com/how-to/server-2016/dns/configure-secondary-zone-windows-server-2016/) to help us set this up.
+* We ran into the problem of the DNS records not transmitting correctly, so we had to go to each zone we were copying from the original server and go to Properties --> Zone Transfers and check "Allow zone transfers" to any server. This made it work.
