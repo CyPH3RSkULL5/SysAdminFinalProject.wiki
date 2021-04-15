@@ -7,4 +7,4 @@ Docker is setup with the following configurations
 * DNS Server: 172.16.1.12
 * Alternate DNS Server: 172.16.1.13
 ## Setup
-INSERT DOCKER SETUP HERE
+Go to the [Build Documentation](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation) for specific setup strategies relating to Ubuntu systems.
