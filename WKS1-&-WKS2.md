@@ -8,7 +8,8 @@ WKS1 and WKS2 are setup with the following configurations
 * Alternate DNS Server: 172.16.1.13
 ## Setup
 Go to the [Build Documentation](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation) for specific setup strategies relating to joining a windows system to a domain.
-* Change IP to be given by DHCP server
+
+**Change IP to be given by DHCP server**
 1. Go into adapter settings in network.
 2. Right click on Ethernet0 and select properties
 3. Click on Internet Protocol Version 4 and select properties
