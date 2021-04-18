@@ -1,4 +1,3 @@
-* Steps
 ** mgmt02
    * sudo apt install ansible sshpass python3-paramiko
    * sudo adduser ansible (password ansible)
