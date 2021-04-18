@@ -1,0 +1,72 @@
+* Steps
+** mgmt02
+   * sudo apt install ansible sshpass python3-paramiko
+   * sudo adduser ansible (password ansible)
+   * sudo usermod -aG sudo ansible
+   * added the following to ~/etc/sudoers.d/group4~
+     #+BEGIN_SRC bash
+     ansible        ALL(ALL)        NOPASSWD: ALL
+     #+END_SRC
+   * ssh-keygen (no passphrase)
+   * ssh-copy-id util-group4.group4.local
+** util
+   * sudo adduser ansible (password ansible)
+   * sudo yum install sshpass python3-paramiko
+   * added the following to ~/etc/sudoers.d/group4~
+     #+BEGIN_SRC bash
+     ansible        ALL(ALL)        NOPASSWD: ALL
+     #+END_SRC
+   * ssh-keygen (no passphrase)
+   * ssh-copy-id mgmt2-group4.group4.local
+** Ansible Packages
+     For the ansible deployment, I wanted to automate a deployment of
+     a development server. On the target machine, I wanted to deploy
+      java and a text editor (vim)
+    * vim: https://galaxy.ansible.com/weareinteractive/vim
+    * java: https://galaxy.ansible.com/geerlingguy/java
+    * Playbook looks like this:
+      #+BEGIN_SRC yml
+      - hosts: developer
+        become: yes
+	
+	roles: 
+	 - role: geerlingguy.java
+	 - role: weareinteractive.vim
+	 
+	tasks:
+	 - name: add user
+	   user: 
+	     name: develop
+	     password: "HASHED SHA-512 PASSWORD"
+      #+END_SRC
+      * The password here needs to be hashed with sha512 in order for
+        ansible to take it. I did this with the ~mkpasswd~ program
+        that comes with the ~whois~ package on ubuntu.
+    
+** Ansible Interactive Control of Linux
+  In order to control linux machines interactivly, we'll need an
+  ansible user on every linux machine. The ansible user must be sudo
+  and the following needs to be in ~/etc/sudoers.d/group4~: 
+     #+BEGIN_SRC bash
+     ansible        ALL(ALL)        NOPASSWD: ALL
+     #+END_SRC
+  ssh keys need to be made and copied to the mgmt2 server. 
+
+  From here, we can control every linux machine with some playbooks.
+
+*** We can install packages!
+    To do so, we'll make a playbook for apt to install some packages
+    
+    #+BEGIN_SRC yaml
+    - hosts: apt
+      become: yes
+      
+      tasks:
+      - name: install emacs with apt
+        apt:
+	  name: emacs
+    #+END_SRC
+    This will install emacs with all hosts with the /apt/ role
+    
+    The same can be done with yum. Under tasks, we'll replace /apt/
+    with /yum/.
