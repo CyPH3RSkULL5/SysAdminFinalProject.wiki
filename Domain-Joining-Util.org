@@ -1,0 +1,8 @@
+  * To join the util machine to the domain, we'll install the following
+    * realmd, samba, samba-common, oddjob oddjob-mkhomedir sssd
+  * With this, we can join the machine to the domain with the following command:
+    #+BEGIN_SRC bash
+     realm join --user=username@yourdomain.local yourdomain.local
+     realm list
+    #+END_SRC
+  * Now you can login with a domain account
