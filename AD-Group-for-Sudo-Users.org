@@ -1,0 +1,10 @@
+This can be done in the Active Directory Users and Computers program on MGMT1
+
+1. Enter the Users section of AD Users and Computers
+2. Create a new group called ~SUDO~ or something descriptive
+3. Add the users that you need to that group
+4. On our domain bounded linux machine, log in as a local sudo user and edit the ~/etc/sudoers/~ to add the following line:
+#+BEGIN_SRC config
+%DOMAIN\\SUDO     ALL=(ALL)    ALL
+#+END_SRC
+5. Log out of the sudo account and log in as a domain user to test the new permissions.
