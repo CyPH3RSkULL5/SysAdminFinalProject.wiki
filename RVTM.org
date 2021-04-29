@@ -8,7 +8,7 @@
 |    7. | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)                                                                                                                                                                      |   [[RVTM#test-7][7]]   |
 |    8. | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.                                                                                                                                                                |  [[RVTM#test-8][8]]    |
 |    9. | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.                                                                                                                                                                     |  [[RVTM#test-9][9]]    |
-|   10. | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.                                                                                                                                                                                                                                                      |      |
+|   10. | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.                                                                                                                                                                                                                                                      |  [[RVTM#test-10][10]]    |
 |   11. | Use Ansible to install an apt-package.                                                                                                                                                                                                                                                      |  [[RVTM#test-11][11]]      |
 |   12. | Use Ansible to install a yum package.                                                                                                                                                                                                                                                      |  [[RVTM#test-12][12]]      |
 |   13. | Use Ansible to add a new Linux local user can be an SSH user or one with a password.                                                                                                                                                                                                                                                      |  [[RVTM#test-13][13]]      |
@@ -85,6 +85,11 @@
 
 ** Test 10
 *Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.*
+
+1. Make a file on a user's desktop.
+2. Go to the file share
+3. See that the file is in the file share.
+4. Go to the second node of the dfs and see that the file is there as well.
 
 ** Test 11
 *Use Ansible to install an apt-package.*
