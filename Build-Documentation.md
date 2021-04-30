@@ -82,7 +82,7 @@ Build Documentation for Group 4's SYS265 Final Project.
 3. To make the user a sudo user, use the command `usermod -aG sudo user`
 
 
-#FW are setup with the following configurations
+# FW are setup with the following configurations
 ## Networking
 * DNS Hostname: fw-group4
 * Domain: group4.local
