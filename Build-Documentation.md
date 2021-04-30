@@ -7,10 +7,16 @@ Build Documentation for Group 4's SYS265 Final Project.
 * [Joining a Domain Through Powershell (On Windows Machines)](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#joining-a-domain-through-powershell-on-windows-machines)
 * [Joining CentOS Machines to a Domain](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#joining-centos-machines-to-a-domain)
 
-**Ubuntu:**
+## Ubuntu:
 * [Networking an Ubuntu Server](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#networking-an-ubuntu-server)
 * [Changing Hostname on Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#changing-hostname-on-ubuntu)
 * [Adding a Sudo User to Ubuntu](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#adding-a-sudo-user-to-ubuntu)
+
+## Firewall
+* [Firewall Setup](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#firewall-setup)
+
+## DHCP
+* [DHCP Setup](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#dhcp)
 
 ***
 
