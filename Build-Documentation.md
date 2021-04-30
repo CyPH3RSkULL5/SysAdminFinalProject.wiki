@@ -16,7 +16,7 @@ Build Documentation for Group 4's SYS265 Final Project.
 * [Firewall Setup](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#firewall-setup)
 
 ## DHCP
-* [DHCP Setup](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#dhcp)
+* [DHCP Setup](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation#dhcp-1)
 
 ***
 
