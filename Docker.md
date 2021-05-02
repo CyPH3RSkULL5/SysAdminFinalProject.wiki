@@ -85,3 +85,15 @@ sudo chmod +x /usr/local/bin/docker-compose
 ### Docker Networking
 
 `docker-compose ps`
+
+## Installing MediaWiki
+
+Below command will download and create a new docker container called mediawiki and link local host system port 80 with container's exposed port 80.
+
+`docker run -d --name=mediawiki -p 80:80 linuxconfig/mediawiki`
+
+To create a new database eg. mediawiki2 enter:
+`docker exec -it mediawiki mysqladmin -uadmin -ppass create mediawiki2`
+
+Use the following linux command to update or reset MariaDB user password. The below command will set a new admin user password:
+`docker exec -it mediawiki mysqladmin -uadmin -ppass password abc123`
