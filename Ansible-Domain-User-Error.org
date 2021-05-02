@@ -1,0 +1,11 @@
+We were not able to finish this part of the assignment due to errors that we could not solve. We believe it to be an ssh issue, but at some point we figured out how to manually authenticate but that still threw a different error.
+
+[[https://github.com/CyPH3RSkULL5/SysAdminFinalProject/blob/main/ansibleerror.png]]
+
+This is the error we received that stopped us from doing this part of the assignment. 
+
+[[https://github.com/CyPH3RSkULL5/SysAdminFinalProject/blob/main/ansibleplaybook.png]]
+
+And this was the playbook that was meant to be used.
+
+We all just ran out of time trying to figure out this error.
