@@ -2,6 +2,7 @@
 1. Upload image to a network share.
 2. Create a new group policy in our forest called Wallpaper or something descriptive.
 3. Edit the GPO and go to the following path: 
+
   Computer Configuration > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections
 
 
@@ -9,10 +10,12 @@
 1. Create a new group policy in our forest named RDP or something descriptive.
 2. In that GPO, add our workstations to the security filtering.
 3. Now, right click on the GPO and edit it enable the Remote Desktop Policy at the following path:
+
   Computer Configuration > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections > Allow users to connect remotely...
 
 * GPO Home Location
 1. Create a new group policy in our forest named Home Location or something descriptive.
 2. Edit that GPO and follow the following path:
+
   User Configuration > Windows Settings > Folder Redirection
 3. In here, you can add the paths for each user directory and add them to shares.
