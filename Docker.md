@@ -14,7 +14,7 @@ Docker is setup with the following configurations
 ## Setup
 Go to the [Build Documentation](https://github.com/CyPH3RSkULL5/SysAdminFinalProject/wiki/Build-Documentation) for specific setup strategies relating to Ubuntu systems.
 
-### Step Install Docker
+### Install Docker
 
 1. First, update your existing list of packages:
 `sudo apt update`
