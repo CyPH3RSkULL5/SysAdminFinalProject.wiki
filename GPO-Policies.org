@@ -1,4 +1,9 @@
 * GPO Wallpaper
+1. Upload image to a network share.
+2. Create a new group policy in our forest called Wallpaper or something descriptive.
+3. Edit the GPO and go to the following path: 
+  Computer Configuration > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections
+
 
 * GPO RDP
 1. Create a new group policy in our forest named RDP or something descriptive.
